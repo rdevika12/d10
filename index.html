@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline for a project</title>
+    <style>
+        .timeline.container {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            margin: 20px;
+            padding-left: 40px for line;
+        }
+        .timeline.container::before {
+            content: "";
+            position: absolute;
+            left: 20px;
+            position: top  0;
+            bottom: 0;
+            background: aqua;
+        }
+        .timeline-item {
+            position: relative;
+            margin: 20px ;
+            padding: 10px 20px;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+        .timeline-item::before {
+            content: "";
+            position: abosulte;
+            left: -30px;
+            position: near line top 15px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: dodgerblue;
+            border: 3px solid white;
+        }
+    </style>
+</head>
+<body>
+    <div class="timeline-container">
+        <div class="timeline-item">
+            <h>Step 1: School</h>
+            <p>Started schooling at XYZ</p>
+        </div>
+        <div class="timeline-item">
+            <h>Step 2: College</h>
+            <p>I am persuing post graduate degree in GAKUMS</p>
+        </div>
+        <div class="timeline-item">
+            <h>Step 3: present</h>
+            <p>I am currently learning  new skill</p>
+        </div>
+    </div>
+    
+</body>
+</html>
